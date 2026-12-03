@@ -1,0 +1,12 @@
+{
+	"nodes":[
+		{"id":"43899d20ceaeecb2","type":"text","text":"Jakob zlanařil Dahira","x":-617,"y":-296,"width":250,"height":60},
+		{"id":"eb6e2d791454d71b","type":"text","text":"Dahir zmanipuloval bratra","x":-617,"y":-218,"width":250,"height":60},
+		{"id":"69ae816f299494d5","type":"text","text":"Dahir","x":-260,"y":-356,"width":250,"height":60},
+		{"id":"4c469397333812d3","type":"text","text":"Jakob","x":40,"y":-356,"width":250,"height":60},
+		{"id":"717c1dbeefcf48f2","type":"text","text":"Se'ir","x":360,"y":-356,"width":250,"height":60},
+		{"id":"9fcebdab80f06498","type":"text","text":"Mistr Jaques","x":360,"y":-248,"width":250,"height":60},
+		{"id":"1f71d2acca238751","type":"text","text":"Se'ir zmanipuloval šlechtice","x":-617,"y":-140,"width":250,"height":60}
+	],
+	"edges":[]
+}
